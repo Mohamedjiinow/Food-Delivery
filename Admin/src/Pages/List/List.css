@@ -1,0 +1,83 @@
+.list-table-format{
+    display: grid;
+    grid-template-columns: 2.5fr 6fr 3fr 3fr 0.8fr;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 15px;
+    border: 1px solid #cacaca;
+    font-size: 13px;
+    max-width: 900px
+
+}
+.list-table{
+  padding-bottom: 18px;
+}
+.list-table-format.title{
+   background-color: #f9f9f9;
+}
+.list-table-format img{
+    width: 50px;
+}
+
+/* Weelka ay ku jiraan labada badansi ay isku dhinac u fariistaan */
+.list-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    justify-content: center;
+}
+
+/* Style-ka guud ee qoraalada la riixayo */
+.cursor {
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+/* Batoonka Edit (Buluug/Cagaar khafif ah) */
+.edit-btn {
+    color: #2563eb; /* Blue color */
+    background-color: #eff6ff;
+    border: 1px solid #bfdbfe;
+}
+
+.edit-btn:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* Batoonka Delete (X-ka cas) */
+.delete-btn {
+    color: #dc2626; /* Red color */
+    background-color: #fef2f2;
+    border: 1px solid #fecaca;
+    font-weight: bold;
+}
+
+.delete-btn:hover {
+    background-color: #dc2626;
+    color: white;
+}
+
+/* In yar oo hagaajin ah si safafku isku mid u noqdaan */
+.list-table-format {
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 1fr 1fr 1fr; /* Hubi in Action-ka uu boos fiican haysto */
+    align-items: center;
+    gap: 10px;
+    padding: 12px 15px;
+    border: 1px solid #ededed;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .list-table-format{
+        grid-template-columns: 1fr 0.5fr 1fr;
+        gap: 10px;
+    }
+    .list-table-format.title{
+        display: none;
+    }
+}

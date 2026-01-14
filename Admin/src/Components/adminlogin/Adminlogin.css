@@ -1,0 +1,89 @@
+/* AdminLogin.css */
+.login-wrapper {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f4f7f6; /* Midab khafiif ah */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-card h2 {
+    margin-bottom: 10px;
+    color: #333;
+    font-size: 28px;
+}
+
+.login-card p {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.error-msg {
+    background: #ffe0e0;
+    color: #e74c3c;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    border: 1px solid #fab1b1;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+    transition: 0.3s;
+    box-sizing: border-box; /* Muhiim si input-ka uusan u baxsan */
+}
+
+.input-group input:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 5px tomato;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 14px;
+    background: tomato;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: tomato;
+}
+
+.login-btn:disabled {
+    background: #95a5a6;
+    cursor: not-allowed;
+}
