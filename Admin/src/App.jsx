@@ -8,6 +8,8 @@ import List from './Pages/List/List'
 import AdminLogin from './Components/adminlogin/AdminLogin'
 import { ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
+import AdminDashboard from './Pages/Dashboard/dashoard'
+import Report from './Pages/Report/Report'
 
 const App = () => {
   const url = 'http://localhost:4000';
@@ -45,6 +47,9 @@ const App = () => {
           <Route path="/" element={<Navigate to="/add" />} />
           <Route path="/add" element={<Add url={url} />} />
           <Route path="/list" element={<List url={url} />} />
+          <Route path="/dashboard" element={<AdminDashboard url={url} />} />
+          <Route path="/report" element={<Report url={url} />} />
+
           <Route path="/orders" element={<Orders url={url} />} />
         </Routes>
       </div>
