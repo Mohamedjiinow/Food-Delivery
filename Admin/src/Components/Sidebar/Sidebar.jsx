@@ -27,10 +27,10 @@ const Sidebar = () => {
                 <img src={assets.order_icon} alt="" />
                 <p>Orders</p>
             </NavLink>
-            <NavLink to='/Report' className="sidebar-option">
+            {/* <NavLink to='/Report' className="sidebar-option">
                 <img src={assets.order_icon} alt="" />
                 <p>Report</p>
-            </NavLink>
+            </NavLink> */}
         </div>
     </div>
   )

@@ -43,7 +43,9 @@ const Dashboard = ({ url }) => {
         // Orders Chart
         const map = {};
         data.forEach(order => {
-          const date = order.createdAt.split("T")[0];
+          // Bedel line-kaas una qor sidatan:
+const date = order.createdAt ? order.createdAt.split("T")[0] : "Unknown";
+          // const date = order.createdAt.split("T")[0];
           if (!map[date]) {
             map[date] = { Revenue: 0, TotalOrders: 0, DeliveredOrders: 0 };
           }
